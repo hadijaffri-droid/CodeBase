@@ -13,6 +13,7 @@ class Stepper_Motor : public ShieldBase
 {
  public:
  explicit Stepper_Motor(const char *name,uint8_t step_pin,uint8_t direction_pin, uint8_t enable_pin);
+ ~Stepper_Motor() override = default;
  enum Direction 
  {
     clockwise,
